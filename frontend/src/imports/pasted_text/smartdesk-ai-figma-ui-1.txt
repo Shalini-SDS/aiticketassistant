@@ -1,0 +1,435 @@
+Create a modern, futuristic, enterprise-grade AI SaaS dashboard UI in Figma for a project called:
+
+SmartDesk AI
+“AI-Powered Customer Support Intelligence Platform”
+
+The platform is an AI-powered helpdesk and support ticket intelligence system for an e-commerce company called “ShopEase”.
+
+The design should feel like:
+
+a premium AI SaaS product,
+modern enterprise software,
+intelligent operations dashboard,
+futuristic but clean,
+highly polished hackathon-winning UI.
+
+Use:
+
+dark theme primary UI,
+glassmorphism cards,
+smooth gradients,
+glowing AI effects,
+rounded cards,
+modern typography,
+responsive layouts,
+professional analytics dashboard style.
+🎨 Design System
+Theme
+
+Dark AI enterprise dashboard.
+
+Color Palette
+
+Background: #0F172A
+Secondary Background: #111827
+Card Background: rgba(255,255,255,0.05)
+Primary Accent: Electric Blue
+Secondary Accent: Cyan
+Critical: Red
+Warning: Orange
+Success: Green
+Text Primary: White
+Text Secondary: Gray
+
+Typography
+
+Use:
+
+Inter
+Poppins
+Satoshi
+
+Modern SaaS typography hierarchy.
+
+📱 RESPONSIVE DESIGN
+
+Create:
+
+desktop layouts,
+tablet layouts,
+mobile layouts.
+🧩 Create Complete UI/UX for the Following Pages
+1️⃣ Landing Page
+
+Design a futuristic AI SaaS landing page.
+
+Hero Section
+
+Left side:
+
+Large headline:
+“AI-Powered Customer Support Intelligence”
+
+Subheadline:
+“Automate ticket classification, prioritization, incident detection, and support workflows using advanced AI.”
+
+Buttons:
+
+Get Started
+Watch Demo
+
+Right side:
+
+3D AI dashboard illustration,
+floating analytics cards,
+glowing AI workflow visuals.
+Features Section
+
+Create feature cards with icons for:
+
+AI Ticket Classification
+Sentiment Detection
+Smart Routing
+Incident Detection
+SLA Prediction
+AI Reply Suggestions
+Voice Complaint Support
+Screenshot Understanding
+
+Use hover effects and glowing borders.
+
+Workflow Section
+
+Visual 3-step workflow:
+Submit Ticket → AI Analysis → Smart Resolution
+
+Use animated arrows and futuristic diagrams.
+
+Analytics Preview Section
+
+Show mini charts:
+
+ticket spikes,
+incident alerts,
+sentiment trends,
+SLA compliance.
+Testimonials Section
+
+Enterprise-style testimonials.
+
+Footer
+
+Modern SaaS footer with:
+
+Features
+Docs
+Contact
+Privacy Policy
+Social Icons
+2️⃣ Authentication Pages
+
+Create:
+
+Login page
+Signup page
+Forgot password page
+
+Use split-screen layout.
+
+Left side:
+
+futuristic AI illustration.
+
+Right side:
+
+authentication form.
+
+Include role selection:
+
+Customer
+Support Agent
+Admin
+
+Add glassmorphism effects and smooth animations.
+
+3️⃣ Customer Dashboard
+
+Create a modern customer support portal.
+
+Sidebar Navigation
+Dashboard
+Create Ticket
+My Tickets
+Notifications
+AI Assistant
+Settings
+Main Dashboard
+
+Top analytics cards:
+
+Open Tickets
+Resolved Tickets
+Pending Responses
+Escalations
+Recent Tickets Table
+
+Columns:
+
+Ticket ID
+Category
+Priority
+Status
+Last Updated
+
+Use colored priority badges.
+
+AI Assistant Widget
+
+Floating AI support assistant card.
+
+4️⃣ Create Ticket Page
+
+This is one of the most important pages.
+
+Design a premium AI-powered ticket submission experience.
+
+Layout
+
+Two-column layout.
+
+Left Side Form
+
+Fields:
+
+Subject
+Description
+Order ID
+Optional category dropdown
+
+Large textarea with AI hints.
+
+Right Side AI Panel
+
+Include:
+
+Upload screenshot area
+Voice complaint button
+AI live analysis preview
+Predicted category
+Predicted priority
+Sentiment indicator
+
+Use animated AI processing effects.
+
+Bottom Submit Button
+
+Large glowing button:
+“Submit Ticket”
+
+AI Processing Animation
+
+Show:
+“Analyzing Ticket…”
+“Detecting Sentiment…”
+“Assigning Team…”
+
+with futuristic loading animations.
+
+5️⃣ Ticket Details Page
+
+Design detailed ticket management UI.
+
+Sections
+Ticket details
+Attachments
+AI insights
+Conversation timeline
+Status tracking
+AI Insights Panel
+
+Show:
+
+category,
+priority,
+sentiment,
+SLA risk,
+similar tickets,
+escalation probability.
+
+Use glowing AI cards.
+
+Timeline Section
+
+Visual ticket journey:
+Created → Assigned → In Progress → Resolved
+
+Chat Section
+
+Modern support conversation UI between customer and agent.
+
+6️⃣ Support Agent Dashboard
+
+This should feel like an AI operations command center.
+
+Sidebar
+Dashboard
+Assigned Tickets
+Incident Alerts
+Team Queue
+Analytics
+AI Insights
+Top Metrics Cards
+Open Tickets
+High Priority
+SLA Risks
+Active Incidents
+
+Use animated statistics cards.
+
+Ticket Queue Table
+
+Columns:
+
+Ticket ID
+Customer
+Category
+Sentiment
+Priority
+Assigned Team
+Status
+
+Use:
+
+color-coded indicators,
+glowing urgency tags,
+live activity status.
+Right AI Intelligence Panel
+
+Include:
+
+AI Suggested Reply
+Similar Tickets
+Escalation Risk
+Emotion Score
+Recommended Actions
+
+This should feel highly futuristic.
+
+7️⃣ Incident Detection Dashboard
+
+This is the main WOW page.
+
+Create a futuristic operational monitoring dashboard.
+
+Main Alert Banner
+
+Large glowing alert:
+🚨 “Possible Payment Gateway Outage Detected”
+
+Charts & Analytics
+
+Include:
+
+Complaint spike graph
+Ticket heatmap
+Category distribution
+Sentiment analysis graph
+SLA breach prediction graph
+AI Incident Summary Card
+
+Example:
+“124 users reported payment failures within 20 minutes.”
+
+Similar Complaint Clusters
+
+Show grouped tickets visually.
+
+Live Incident Feed
+
+Real-time alert cards.
+
+8️⃣ Analytics Dashboard
+
+Enterprise business intelligence style dashboard.
+
+Include:
+
+Tickets by category
+Ticket trends
+Resolution time
+Team performance
+Sentiment trends
+SLA compliance
+
+Use:
+
+line charts,
+pie charts,
+heatmaps,
+progress indicators.
+9️⃣ Admin Panel
+
+Design enterprise admin controls.
+
+Features:
+
+Manage agents
+Team workload
+Permissions
+SLA settings
+AI configuration
+System health monitoring
+
+Use modern settings UI.
+
+🔟 Notifications Center
+
+Design a notifications panel for:
+
+SLA breach alerts
+Escalation alerts
+Incident detection
+Team assignment updates
+
+Use animated notification cards.
+
+1️⃣1️⃣ AI Assistant Interface
+
+Create conversational AI support assistant UI.
+
+Agent can ask:
+
+“Summarize this issue”
+“Generate response”
+“Find similar complaints”
+
+Design modern AI chat interface with typing animations.
+
+🎯 SPECIAL UI REQUIREMENTS
+
+Use:
+
+futuristic glowing borders,
+animated charts,
+floating cards,
+AI pulse animations,
+smooth hover effects,
+soft shadows,
+blurred glass backgrounds,
+microinteractions,
+live dashboard feel.
+
+The UI should look like:
+
+modern AI operations software,
+premium SaaS platform,
+enterprise intelligence dashboard.
+
+Avoid:
+
+cartoonish design,
+basic CRUD layouts,
+plain tables,
+outdated enterprise styling.
+
+The final design should feel like a real-world AI startup product ready for enterprise deployment and hackathon presentation.
